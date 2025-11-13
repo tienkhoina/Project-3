@@ -1,0 +1,16 @@
+{
+  "ID": "BP1",
+  "module_ids": [
+    "M1",
+    "M2"
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ]
+  ],
+  "num_epoch_train": 0,
+  "fitness_acc": [],
+  "fitness_params": null
+}

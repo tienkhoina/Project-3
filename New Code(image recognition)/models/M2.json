@@ -1,0 +1,117 @@
+{
+  "ID": "M2",
+  "type": "conv_block",
+  "layers": [
+    {
+      "class": "Conv2d",
+      "config": {
+        "in_channels": 3,
+        "out_channels": 16,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          1,
+          1
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "groups": 1,
+        "bias": true
+      }
+    },
+    {
+      "class": "ReLU",
+      "config": {
+        "inplace": false
+      }
+    },
+    {
+      "class": "MaxPool2d",
+      "config": {
+        "kernel_size": 2,
+        "stride": 2,
+        "padding": 0,
+        "dilation": 1,
+        "ceil_mode": false
+      }
+    },
+    {
+      "class": "Conv2d",
+      "config": {
+        "in_channels": 16,
+        "out_channels": 32,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          1,
+          1
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "groups": 1,
+        "bias": true
+      }
+    },
+    {
+      "class": "ReLU",
+      "config": {
+        "inplace": false
+      }
+    },
+    {
+      "class": "MaxPool2d",
+      "config": {
+        "kernel_size": 2,
+        "stride": 2,
+        "padding": 0,
+        "dilation": 1,
+        "ceil_mode": false
+      }
+    },
+    {
+      "class": "Flatten",
+      "config": {
+        "start_dim": 1,
+        "end_dim": -1
+      }
+    },
+    {
+      "class": "Linear",
+      "config": {
+        "in_features": 2048,
+        "out_features": 128,
+        "bias": true
+      }
+    },
+    {
+      "class": "ReLU",
+      "config": {
+        "inplace": false
+      }
+    }
+  ],
+  "fitness_acc": [],
+  "fitness_summary": {
+    "ID": "M2",
+    "Type": "conv_block",
+    "MeanAccuracy": 0.0,
+    "Parameters": 267360,
+    "NumEvaluations": 0
+  }
+}

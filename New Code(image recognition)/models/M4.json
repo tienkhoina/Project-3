@@ -1,0 +1,65 @@
+{
+  "ID": "M4",
+  "type": "reshape_block",
+  "layers": [
+    {
+      "class": "Linear",
+      "config": {
+        "in_features": 32,
+        "out_features": 512,
+        "bias": true
+      }
+    },
+    {
+      "class": "Unflatten",
+      "config": {
+        "training": true,
+        "dim": 1,
+        "unflattened_size": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "class": "Conv2d",
+      "config": {
+        "in_channels": 8,
+        "out_channels": 16,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "stride": [
+          1,
+          1
+        ],
+        "padding": [
+          1,
+          1
+        ],
+        "dilation": [
+          1,
+          1
+        ],
+        "groups": 1,
+        "bias": true
+      }
+    },
+    {
+      "class": "ReLU",
+      "config": {
+        "inplace": false
+      }
+    }
+  ],
+  "fitness_acc": [],
+  "fitness_summary": {
+    "ID": "M4",
+    "Type": "reshape_block",
+    "MeanAccuracy": 0.0,
+    "Parameters": 18064,
+    "NumEvaluations": 0
+  }
+}

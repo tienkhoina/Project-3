@@ -1,0 +1,43 @@
+{
+  "ID": "M6",
+  "type": "classifier",
+  "layers": [
+    {
+      "class": "Flatten",
+      "config": {
+        "start_dim": 1,
+        "end_dim": -1
+      }
+    },
+    {
+      "class": "Linear",
+      "config": {
+        "in_features": 1024,
+        "out_features": 128,
+        "bias": true
+      }
+    },
+    {
+      "class": "ReLU",
+      "config": {
+        "inplace": false
+      }
+    },
+    {
+      "class": "Linear",
+      "config": {
+        "in_features": 128,
+        "out_features": 10,
+        "bias": true
+      }
+    }
+  ],
+  "fitness_acc": [],
+  "fitness_summary": {
+    "ID": "M6",
+    "Type": "classifier",
+    "MeanAccuracy": 0.0,
+    "Parameters": 132490,
+    "NumEvaluations": 0
+  }
+}
